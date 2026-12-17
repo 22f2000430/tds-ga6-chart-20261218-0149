@@ -1,0 +1,1 @@
+Extracted the exact revenue values (D01-D12) from the base64-encoded PNG images embedded in the interactive chart script in chart.html, verified via browser screenshot visualization.
